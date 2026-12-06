@@ -15,11 +15,11 @@ public:
             return (nullptr);
         }
         while(temp!=nullptr&&temp->next!=nullptr){
-            if(mpp.find(temp)!=mpp.end()){
-                return(temp);
-            }
-            mpp[temp]=1;
-            temp=temp->next;
+           if(mpp.find(temp)!=mpp.end()){
+            return temp;
+           }
+           mpp[temp]=1;
+           temp=temp->next;
 
         }
         return(nullptr);
